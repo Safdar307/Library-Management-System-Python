@@ -1,0 +1,39 @@
+{
+    "books": [
+        {
+            "book_id": 1,
+            "title": "Zarb e kalim",
+            "author": "Allama Muhammad Iqbal",
+            "available": true
+        },
+        {
+            "book_id": 2,
+            "title": "Thanda Gosht",
+            "author": "Sadat Hussain Manto",
+            "available": true
+        },
+        {
+            "book_id": 3,
+            "title": "Zavia",
+            "author": "Ban o Qudsia",
+            "available": true
+        }
+    ],
+    "members": [
+        {
+            "member_id": 1,
+            "name": "Safdar Ali",
+            "borrowed_books": []
+        },
+        {
+            "member_id": 2,
+            "name": "Ahmed Ali",
+            "borrowed_books": []
+        },
+        {
+            "member_id": 3,
+            "name": "Shahid Khan Afridi",
+            "borrowed_books": []
+        }
+    ]
+}
